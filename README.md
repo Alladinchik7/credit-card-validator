@@ -26,7 +26,7 @@
     ```markdown
         
         ```bash
-        git clone https://github.com/YOUR_USERNAME/credit-card-validator.git
+        git clone https://github.com/Alladinchik7/credit-card-validator.git
         ```
 
 2. Перейдите в директорию проекта
@@ -35,6 +35,14 @@
 
         ```bash
         cd credit-card-validator
+        ```
+3. Создайте .env файл для БД(используйте экземпляр .env.example)
+
+4. Войдите в директорию с main файлом
+
+    ```markdown
+
+        ```bash
         cd cmd
         ```
 
